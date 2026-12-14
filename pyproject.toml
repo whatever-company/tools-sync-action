@@ -9,7 +9,7 @@ dependencies = [
     "pygithub==2.11.0",
     "python-dotenv==1.2.4",
     "httpx2==2.16.2",
-    "semver==3.2.0",
+    "semver==3.2.1",
 ]
 
 [dependency-groups]
