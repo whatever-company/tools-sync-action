@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:0.13.13-alpine@sha256:d5f4719a244ddd549bc32a652ccbece5bb7773507e2d140a1f77092609326dbb AS uv
+FROM ghcr.io/astral-sh/uv:0.13.15-alpine@sha256:14d8fbfc2f3c249911943790d7f287b1e13ca0dd7589fde92ff869898ce58b08 AS uv
 SHELL ["/bin/sh", "-o", "pipefail", "-c"]
 
 WORKDIR /app
